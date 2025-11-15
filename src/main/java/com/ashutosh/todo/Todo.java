@@ -1,4 +1,4 @@
-﻿package com.ashutosh.todo;
+package com.ashutosh.todo;
 
 public class Todo {
     private final int id;
